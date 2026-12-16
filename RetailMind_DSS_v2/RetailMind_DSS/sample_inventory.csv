@@ -1,0 +1,3 @@
+product_id,product_name,category,store_id,price,cost,salvage,discount,inventory_level,units_ordered,lead_time_days,review_days,shelf_life_days,daily_sales
+SKU-DEMO-001,Sua tuoi demo,Groceries,S001,42000,27000,9000,5,24,6,2,7,5,8|7|9|8|10|0|7|8|9|7|10|8|9|7|8|9|10|8|0|7|9|8|7|8|9|10|8|9
+SKU-DEMO-002,Chuot demo,Electronics,S002,245000,128000,45000,0,15,3,5,7,0,3|4|2|5|4|3|4|3|5|4|3|2|4|5|3|4|4|3|5|4|3|4|4|2|3|4|5|3
